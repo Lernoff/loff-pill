@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.2.3/LOFF-1.2.3-win64.zip">Download LOFF 1.2.3 for Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.2.4/LOFF-1.2.4-win64.zip">Download LOFF 1.2.4 for Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.2.3">What's new</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.2.4">What's new</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -26,7 +26,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.2.3/LOFF-1.2.3-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.2.4/LOFF-1.2.4-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -57,7 +57,7 @@ Hold a free place on the island and drag it to any edge of the screen. You can l
 
 To make the island really short, remove everything but the clock.
 
-To turn it into a bar along the whole side, like a taskbar, hold it at an edge for half a second. Pull it away and it is an island again. The shape of the bar is on the page Look → Bar, living backgrounds are on Look → Background.
+To turn it into a bar along the whole side, like a taskbar, hold it at an edge for half a second. Pull it away and it is an island again. The shape of the bar is on the page Look → Bar, and Hide the bar there keeps it out of sight until you need it. Living backgrounds are on Look → Background.
 
 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> hides the Windows taskbar and brings it back. To keep the LOFF panel open while you switch windows, turn on "Win keeps it open".
 
