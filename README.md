@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.2.5/LOFF-1.2.5-win64.zip">Download LOFF 1.2.5 for Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.0/LOFF-1.4-win64.zip">Download LOFF 1.4 for Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.2.5">What's new</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.0">What's new</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -26,7 +26,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.2.5/LOFF-1.2.5-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.4.0/LOFF-1.4-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -66,7 +66,7 @@ Hold a free place on the island and drag it to any edge of the screen. You can l
 
 To make the island really short, remove everything but the clock.
 
-To turn it into a bar along the whole side, like a taskbar, hold it at an edge for half a second. Pull it away and it is an island again. The shape of the bar is on the page Look → Bar, and Hide the bar there keeps it out of sight until you need it. Living backgrounds are on Look → Background.
+To turn it into a bar along the whole side, like a taskbar, hold it at an edge for half a second. Pull it away and it is an island again. The shape of the bar is on the page Look → Bar. There it can also hide until you need it, or give way when a window reaches it. Living backgrounds are on Look → Background.
 
 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> hides the Windows taskbar and brings it back. To keep the LOFF panel open while you switch windows, turn on "Win keeps it open".
 
@@ -88,7 +88,28 @@ While the banner of Telegram is there, a click on the card opens the chat. Later
 
 Open System, press "Check" in the row Updates, then "Update". LOFF checks the checksum of the file before it replaces anything. The previous build stays in `backup\LOFF.prev.exe`. Automatic updates can be turned off in System.
 
-Once a day LOFF is counted by an [anonymous counter](https://github.com/Lernoff/loff-count) that shows how many copies are in use. To turn it off, open System → Count me as active.
+Once a day LOFF is counted by an [anonymous counter](https://github.com/Lernoff/loff-count) that shows how many copies are in use and how many people stay with LOFF. To turn it off, open System → Count me as active.
+
+</details>
+
+<details>
+<summary><strong>What goes out to the internet</strong></summary>
+
+No account, no ads, no tracking.
+
+- **Covers.** The artist and the title of a track go to iTunes and Deezer, for SoundCloud the address of the track's page goes to SoundCloud. On from the start, turned off in System.
+- **Weather.** The town you type goes to OpenStreetMap, the rounded place of the town you pick goes to MET Norway. Nothing is asked until you pick a town. LOFF doesn't read your location.
+- **Updates and the count.** GitHub. Both can be turned off.
+- **Google** opens in your browser when you press Search or Translate.
+
+What you listen to, notifications, chats, the clipboard and the screen stay on your computer.
+
+</details>
+
+<details>
+<summary><strong>Known problem: games</strong></summary>
+
+LOFF still misbehaves in some games. The problem is known and being fixed. If something goes wrong, write to the author: the name of the game and what happened is enough. Email, Instagram and Threads are in Settings → Contact.
 
 </details>
 
