@@ -19,8 +19,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/loff-a8d13849.png">
-    <img src="./assets/loff-a8d13849.gif" width="876" alt="The Win key opens the pill into a panel with apps. A name is typed at once and Photoshop is found. The Discord icon is dropped onto Telegram, the two become one tile and it is named Chats. A message from Alice arrives. Held at the lower edge of the screen, the pill becomes a bar with apps, and pointing at the tile lists its two apps; pulled away, it is a pill at the top again. In the settings a living background is turned on and the corners are changed, then the panel stands in its new look.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/loff-2111091e.png">
+    <img src="./assets/loff-2111091e.gif" width="876" alt="The Win key opens the pill into a panel with apps. A name is typed at once and Photoshop is found. The Discord icon is dropped onto Telegram, the two become one tile and it is named Chats. A message from Alice arrives. Held at the lower edge of the screen, the pill becomes a bar with apps, and pointing at the tile lists its two apps; pulled away, it is a pill at the top again. In the settings a living background is turned on and the corners are changed, then the panel stands in its new look.">
   </picture>
 </p>
 
