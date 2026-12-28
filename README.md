@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.0/LOFF-1.5-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.5 for Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.1/LOFF-1.5.1-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.5.1 for Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.0">What's new in 1.5</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.1">What's new in 1.5.1</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -36,7 +36,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.0/LOFF-1.5-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.1/LOFF-1.5.1-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -59,6 +59,22 @@ It runs on Windows 10 version 1809 and newer and on Windows 11, x64. On the firs
 2. **Open the month.** Click the date. Pick a day and type the rest. Days with plans have a dot.
 3. **Turn on the weather.** Click the time, type `weather` and your town, press <kbd>Enter</kbd> and pick the town. Click a day to see its hours.
 4. **LOFF does the rest.** An hour before snow or rain the pill says so. 15 minutes before a plan it counts down, and when it is time it asks: 10 more minutes or done.
+
+<details>
+<summary><strong>How to turn on the lyrics</strong></summary>
+
+Open the player and press the button with the lines. The words roll along with the voice, and at the top and bottom edges the line you hear stands on the closed island in place of the title. Click a line to jump to it. Press the button again to turn everything off.
+
+It works with Spotify, SoundCloud and Amazon Music. In the player the words also follow a browser tab or VLC, if they tell Windows what is playing.
+
+</details>
+
+<details>
+<summary><strong>How to turn the computer off by itself</strong></summary>
+
+Open quick settings and click Auto shutdown. Choose how long from now or a time, then shut down or sleep. In the last minute a card offers 15 more minutes or Cancel. An unsaved document stops the shutdown.
+
+</details>
 
 <details>
 <summary><strong>How to keep the Windows taskbar</strong></summary>
@@ -124,11 +140,13 @@ Once a day LOFF is counted by an [anonymous counter](https://github.com/Lernoff/
 No account, no ads, no tracking.
 
 - **Covers.** The artist and the title of a track go to iTunes and Deezer, for SoundCloud the address of the track's page goes to SoundCloud. On from the start, turned off in System.
+- **Lyrics.** The title, artist, album and length of a song go to [LRCLIB](https://lrclib.net), an open lyrics database, together with the name LOFF, its version and the address of its site. Off at first: nothing is asked until you open the lyrics in the player.
 - **Weather.** The town you type goes to OpenStreetMap, the rounded place of the town you pick goes to MET Norway. Nothing is asked until you pick a town. LOFF doesn't read your location. Both services are told the name LOFF, its version and the address of this page.
-- **Updates and the count.** GitHub. Both can be turned off.
-- **Google** opens in your browser when you press Search or Translate.
+- **Updates.** GitHub. With automatic updates off nothing is downloaded, but LOFF still asks every six hours whether a new version is out.
+- **The count.** GitHub, once a day. Turned off in System.
+- **Google, Genius and Amazon Music** open in your browser when you press their button. Until then nothing goes there.
 
-What you listen to, notifications, chats, the clipboard and the screen stay on your computer.
+Notifications, chats, the clipboard and the screen stay on your computer. So does the list of what you have played: only what is named above goes out, for covers and lyrics.
 
 </details>
 
