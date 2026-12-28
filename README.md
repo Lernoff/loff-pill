@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.2/LOFF-1.4.2-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.4.2 for Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.0/LOFF-1.5-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.5 for Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.2">What's new in 1.4.2</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.0">What's new in 1.5</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -36,13 +36,15 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.4.2/LOFF-1.4.2-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.0/LOFF-1.5-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
 It runs on Windows 10 version 1809 and newer and on Windows 11, x64. On the first start the Windows taskbar goes away, <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> brings it back. The gear in the open panel has the settings.
 
-LOFF speaks English and Russian. It starts in the language of Windows; to switch, open System → Language.
+LOFF speaks 18 languages and starts in the one of Windows. To switch, open System → Language.
+
+<sub>Bahasa Indonesia, Čeština, Deutsch, English, Español, Français, Italiano, Nederlands, Polski, Português (Brasil), Tiếng Việt, Türkçe, Русский, Українська, 日本語, 한국어, 简体中文, 繁體中文</sub>
 
 <details>
 <summary><strong>How to keep the Windows taskbar</strong></summary>
