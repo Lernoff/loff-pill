@@ -24,7 +24,7 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
-  <a href="./README.ru.md">Русский</a>
+  <a href="#languages">18 languages</a>
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 
 It runs on Windows 10 version 1809 and newer and on Windows 11, x64. On the first start the Windows taskbar goes away, <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> brings it back. The gear in the open panel has the settings.
 
-LOFF speaks 18 languages and starts in the one of Windows. To switch, open System → Language.
+<a name="languages"></a>LOFF speaks 18 languages and starts in the one of Windows. To switch, open System → Language.
 
 <sub>Bahasa Indonesia, Čeština, Deutsch, English, Español, Français, Italiano, Nederlands, Polski, Português (Brasil), Tiếng Việt, Türkçe, Русский, Українська, 日本語, 한국어, 简体中文, 繁體中文</sub>
 
