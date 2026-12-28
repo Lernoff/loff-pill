@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.1/LOFF-1.5.1-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.5.1 for Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.5.2 for Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.1">What's new in 1.5.1</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.2">What's new in 1.5.2</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -36,7 +36,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.1/LOFF-1.5.1-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -153,7 +153,7 @@ Notifications, chats, the clipboard and the screen stay on your computer. So doe
 <details>
 <summary><strong>Known problem: games</strong></summary>
 
-LOFF still misbehaves in some games. The problem is known and being fixed. If something goes wrong, write to the author: the name of the game and what happened is enough. Email, Instagram and Threads are in Settings → Contact.
+Since 1.5.2 you see the pointer when you press Win over a game, and the island opens there faster. LOFF may still misbehave in some games: we are not done with them yet. If something goes wrong, write to the author: the name of the game and what happened is enough. Email, Instagram and Threads are in Settings → Contact.
 
 </details>
 
