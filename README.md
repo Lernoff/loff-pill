@@ -24,6 +24,8 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
+  <a href="./LICENSE">License</a>
+  &nbsp; · &nbsp;
   <a href="#languages">18 languages</a>
 </p>
 

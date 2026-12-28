@@ -24,6 +24,8 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
   &nbsp; · &nbsp;
+  <a href="./LICENSE">Лицензия</a>
+  &nbsp; · &nbsp;
   <a href="./README.md">English</a>
 </p>
 
