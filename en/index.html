@@ -21,12 +21,12 @@
 <meta property="og:image:alt" content="A preview of the LOFF panel with apps, a clock and a music player">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#101442">
-<link rel="icon" href="../media/loff.png" type="image/png">
+<link rel="icon" href="../media/icon.webp" type="image/webp">
 <link rel="apple-touch-icon" href="../media/loff.png">
 <link rel="preload" href="../media/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=7f1c5f7a0f">
+<link rel="stylesheet" href="../style.css?v=aa4f336f5e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "LOFF", "description": "LOFF turns the Windows taskbar into a small island at the edge of your screen. Press Win to find apps, control music or check your calendar. Free for Windows 10 and 11 x64.", "url": "https://lernoff.github.io/loff-tablet/en/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10 (1809+), Windows 11, x64", "downloadUrl": "https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip", "softwareVersion": "1.5.2", "image": "https://lernoff.github.io/loff-tablet/media/preview-en.jpg", "sameAs": "https://github.com/Lernoff/loff-tablet", "inLanguage": ["id", "cs", "de", "en", "es", "fr", "it", "nl", "pl", "pt-BR", "vi", "tr", "ru", "uk", "ja", "ko", "zh-Hans", "zh-Hant"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<script src="../site.js?v=503b55c590" defer></script>
+<script src="../site.js?v=a625859489" defer></script>
 </head>
 <body id="top">
 <header class="hero">
@@ -35,9 +35,10 @@
     <img src="../media/lake.webp" alt="" fetchpriority="high" width="1536" height="1024">
   </picture>
   <div class="bar">
-    <a class="brand" href="#top"><img src="../media/loff.png" alt="" width="48" height="48">LOFF</a>
+    <a class="brand" href="#top"><img src="../media/icon.webp" alt="" width="48" height="48">LOFF</a>
     <nav aria-label="Sections">
-      <a href="#features">Features</a><a href="#start">Getting started</a><a href="#faq">FAQ</a>
+      <a href="#features">Features</a><a href="#start">Getting started</a>
+      <a href="#plus" aria-label="LOFF Plus"><span>LOFF </span>Plus</a><a href="#faq">FAQ</a>
     </nav>
     <div class="external">
       <a href="../" hreflang="ru" lang="ru" aria-label="Русский"><svg class="icon globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2.6 8.6h18.8M2.6 15.4h18.8"/></svg>RU</a>
@@ -55,13 +56,16 @@
   <div class="stage">
     <button class="island" type="button" disabled aria-expanded="true" aria-label="Collapse the LOFF preview"
       data-expand="Expand the LOFF preview" data-collapse="Collapse the LOFF preview">
-      <img class="frames" width="1120" height="3984" src="../media/island-en.webp" fetchpriority="high" alt="A preview of the LOFF panel with apps, a clock and a music player">
+      <span class="frames">
+        <img class="panel" width="1120" height="332" src="../media/apps-en.webp" fetchpriority="high" alt="A preview of the LOFF panel with apps, a clock and a music player">
+        <img class="pill" width="636" height="76" src="../media/pill-en.webp" alt="">
+      </span>
       <img class="peek" width="400" height="230" src="../media/peek.webp" alt="">
-      <span class="hint" aria-hidden="true">Click me
+      <span class="hint" aria-hidden="true"><span>Click me
         <svg viewBox="0 0 68 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
           <path d="M63 3Q54 35 5 37M18 27 4 37 17 45"/>
         </svg>
-      </span>
+      </span></span>
     </button>
   </div>
   <a class="scroll" href="#features" aria-label="Features"><svg class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9 8 9-8"/></svg></a>
@@ -78,7 +82,7 @@
         <summary><svg class="icon apps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="7" height="7" rx="1.8"/><rect x="2" y="15" width="7" height="7" rx="1.8"/><rect x="15" y="2" width="7" height="7" rx="1.8"/><rect x="15" y="15" width="7" height="7" rx="1.8"/></svg>Apps and search</summary>
         <p>Press <kbd>Win</kbd> and start typing an app’s name. To make a folder, hold one icon over another and let go.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="../media/apps-en.webp" src="../media/apps-en.mp4" aria-label="Finding Photoshop and grouping Telegram and Discord in a Chats folder"></video>
           <button type="button" hidden aria-label="Play video — Apps and search"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -87,7 +91,7 @@
         <summary><svg class="icon calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="17" rx="3"/><path d="M3 10h18M7 2v5M17 2v5"/></svg>Calendar and weather</summary>
         <p>Click the time and type “dinner tomorrow at 7pm”. Press <kbd>Enter</kbd> to save it. For a forecast, type “weather” followed by your city.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="../media/calendar-en.webp" src="../media/calendar-en.mp4" aria-label="Adding a plan, picking a day, checking the Boston forecast and getting a dinner reminder"></video>
           <button type="button" hidden aria-label="Play video — Calendar and weather"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -96,7 +100,7 @@
         <summary><svg class="icon music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 18V5l13-3v13"/><circle cx="5" cy="18" r="3"/><circle cx="18" cy="15" r="3"/></svg>Music and notifications</summary>
         <p>Click the cover to switch tracks. The button with lines turns on synced lyrics. Messages from Telegram and other apps appear right on the island.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="../media/music-en.webp" src="../media/music-en.mp4" aria-label="Skipping tracks, seeking in a song and receiving a message from Alice"></video>
           <button type="button" hidden aria-label="Play video — Music and notifications"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -105,7 +109,7 @@
         <summary><svg class="icon looks" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="6.5" r="3"/><circle cx="16" cy="17.5" r="3"/><path d="M2 6.5h3m6 0h11M2 17.5h11m6 0h3"/></svg>Appearance</summary>
         <p>Choose Look in settings. Pick glass or graphite, change the background and round the corners. Drag the island to any edge of your screen.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="../media/looks-en.webp" src="../media/looks-en.mp4" aria-label="Choosing a live background and adjusting the corners of the panel"></video>
           <button type="button" hidden aria-label="Play video — Appearance"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -116,6 +120,15 @@
   <section id="start" class="split">
     <div><h2>Getting started</h2><p>Windows 10 (1809 or later) and 11, x64.</p><a class="download" href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip" data-zip><svg class="icon windows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M1 4.1 10.1 2.9v8.4H1zm10.4-1.4L23 1v10.3H11.4zM1 12.6h9.1v8.5L1 19.8zm10.4 0H23V23l-11.6-1.7z"/></svg>Download LOFF</a></div>
     <ol><li><h3>Download the ZIP</h3><p>Unpack the archive into a permanent folder where you can save files.</p></li><li><h3>Run LOFF.exe</h3><p>Installation is optional. You don’t need administrator rights. Windows may show a warning because the app is unsigned.</p></li><li><h3>Press Win</h3><p>The LOFF panel opens. On first launch, LOFF hides the Windows taskbar. Press <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>Alt</kbd>&nbsp;+&nbsp;<kbd>T</kbd> to bring it back.</p></li></ol>
+  </section>
+  <section id="plus" class="split" aria-labelledby="plus-title">
+    <img src="../media/orbit.webp" loading="lazy" decoding="async" alt="" width="1000" height="680">
+    <div>
+      <h2 id="plus-title">LOFF <span>Plus</span> is coming</h2>
+      <p>The island will stay completely free.</p>
+      <p>Plus will be an optional add-on with new features. Everything you use today will stay free, with no new limits. Free updates will be just as big as before.</p>
+      <a href="https://www.threads.com/@lernoffka">Follow development on Threads <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
   </section>
   <section id="faq" class="split">
     <h2>FAQ</h2>
@@ -130,7 +143,7 @@
   </section>
 </main>
 <footer class="wrap">
-  <a class="brand" href="#top"><img src="../media/loff.png" alt="" width="48" height="48">LOFF</a>
+  <a class="brand" href="#top"><img src="../media/icon.webp" alt="" width="48" height="48">LOFF</a>
   <nav aria-label="Links">
     <a href="https://github.com/Lernoff/loff-tablet/releases">All releases</a><a href="https://github.com/Lernoff/loff-tablet">GitHub</a>
     <a href="https://github.com/Lernoff/loff-tablet/issues">Report a bug</a><a href="https://www.threads.com/@lernoffka">Threads</a><a href="../" hreflang="ru" lang="ru">Русский</a>

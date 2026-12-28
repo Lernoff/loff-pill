@@ -1,41 +1,17 @@
 'use strict'
 
-// The sheet is a real 25 fps capture. Reverse from the frame on screen, even
-// if a second click arrives before the panel finishes opening.
+// CSS handles motion and reversal, including changes to reduced-motion preferences.
 function islandPreview(button) {
-  const frames = button.querySelector('.frames')
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)')
-  // Visible bounds inside each sprite cell, taken from the recording.
-  const bounds = [[1120,332], [998,267], [820,173], [718,120], [682,100], [662,90],
-    [651,84], [644,80], [640,78], [638,77], [637,76], [636,76]]
-  const last = bounds.length - 1
-  let index = 0
-  let target = 0
-  let timer
-
-  function advance() {
-    clearTimeout(timer)
-    if (reduced.matches) index = target
-    else index += Math.sign(target - index)
-    frames.style.objectPosition = '50% ' + (100 * index / last) + '%'
-    button.style.setProperty('--frame-width', 100 * bounds[index][0] / bounds[0][0] + '%')
-    button.style.setProperty('--frame-height', 100 * bounds[index][1] / bounds[0][1] + '%')
-    if (index !== target) timer = setTimeout(advance, 40)
-  }
-
   function setOpen(open) {
-    target = open ? 0 : last
     button.setAttribute('aria-expanded', String(open))
     button.setAttribute('aria-label', open ? button.dataset.collapse : button.dataset.expand)
-    advance()
   }
 
   button.disabled = false
-  button.addEventListener('click', () => setOpen(target !== 0))
+  button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'))
   button.addEventListener('keydown', event => {
     if (event.key === 'Escape') setOpen(false)
   })
-  reduced.addEventListener('change', advance)
 }
 
 // Keep native video controls when scripting is disabled. Never auto-play on scroll.
@@ -43,6 +19,17 @@ function demo(clip) {
   const video = clip.querySelector('video')
   const control = clip.querySelector('button')
   const example = clip.closest('details')
+  // Closing a previous example above the viewport can push the new one
+  // off screen. Only adjust for a user action, never on a direct #plus link.
+  example.querySelector('summary').addEventListener('click', () => {
+    if (example.open || !matchMedia('(max-width: 880px)').matches) return
+    requestAnimationFrame(() => {
+      if (!example.open) return
+      const { top, bottom } = example.getBoundingClientRect()
+      if (top < 0 || bottom > innerHeight) example.scrollIntoView({ block: 'start' })
+    })
+  })
+
   function nativeControls() {
     const focused = document.activeElement === control
     control.hidden = true
@@ -86,7 +73,7 @@ async function updateRelease() {
   const repo = 'Lernoff/loff-tablet'
   try {
     const response = await fetch('https://api.github.com/repos/' + repo + '/releases/latest', {
-      credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(4500)
+      priority: 'low', credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(4500)
     })
     if (!response.ok) return
     const {tag_name: tag, assets, draft, prerelease} = await response.json()

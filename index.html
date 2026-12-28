@@ -21,12 +21,13 @@
 <meta property="og:image:alt" content="Пример панели LOFF с приложениями, часами и плеером">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#101442">
-<link rel="icon" href="media/loff.png" type="image/png">
+<link rel="icon" href="media/icon.webp" type="image/webp">
 <link rel="apple-touch-icon" href="media/loff.png">
 <link rel="preload" href="media/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=7f1c5f7a0f">
+<link rel="preload" href="media/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=aa4f336f5e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "LOFF", "description": "LOFF сворачивает панель задач Windows в небольшой островок у края экрана. Нажмите Win, чтобы найти приложение, переключить музыку или открыть календарь. Бесплатно для Windows 10 и 11 x64.", "url": "https://lernoff.github.io/loff-tablet/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10 (1809+), Windows 11, x64", "downloadUrl": "https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip", "softwareVersion": "1.5.2", "image": "https://lernoff.github.io/loff-tablet/media/preview-ru.jpg", "sameAs": "https://github.com/Lernoff/loff-tablet", "inLanguage": ["id", "cs", "de", "en", "es", "fr", "it", "nl", "pl", "pt-BR", "vi", "tr", "ru", "uk", "ja", "ko", "zh-Hans", "zh-Hant"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<script src="site.js?v=503b55c590" defer></script>
+<script src="site.js?v=a625859489" defer></script>
 </head>
 <body id="top">
 <header class="hero">
@@ -35,9 +36,10 @@
     <img src="media/lake.webp" alt="" fetchpriority="high" width="1536" height="1024">
   </picture>
   <div class="bar">
-    <a class="brand" href="#top"><img src="media/loff.png" alt="" width="48" height="48">LOFF</a>
+    <a class="brand" href="#top"><img src="media/icon.webp" alt="" width="48" height="48">LOFF</a>
     <nav aria-label="Разделы">
-      <a href="#features">Возможности</a><a href="#start">Первый запуск</a><a href="#faq">Вопросы</a>
+      <a href="#features">Возможности</a><a href="#start">Первый запуск</a>
+      <a href="#plus" aria-label="LOFF Plus"><span>LOFF </span>Plus</a><a href="#faq">Вопросы</a>
     </nav>
     <div class="external">
       <a href="en/" hreflang="en" lang="en" aria-label="English"><svg class="icon globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2.6 8.6h18.8M2.6 15.4h18.8"/></svg>EN</a>
@@ -55,13 +57,16 @@
   <div class="stage">
     <button class="island" type="button" disabled aria-expanded="true" aria-label="Свернуть пример LOFF"
       data-expand="Раскрыть пример LOFF" data-collapse="Свернуть пример LOFF">
-      <img class="frames" width="1120" height="3984" src="media/island-ru.webp" fetchpriority="high" alt="Пример панели LOFF с приложениями, часами и плеером">
+      <span class="frames">
+        <img class="panel" width="1120" height="332" src="media/apps-ru.webp" fetchpriority="high" alt="Пример панели LOFF с приложениями, часами и плеером">
+        <img class="pill" width="636" height="76" src="media/pill-ru.webp" alt="">
+      </span>
       <img class="peek" width="400" height="230" src="media/peek.webp" alt="">
-      <span class="hint" aria-hidden="true">Нажми
+      <span class="hint" aria-hidden="true"><span>Нажми
         <svg viewBox="0 0 68 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
           <path d="M63 3Q54 35 5 37M18 27 4 37 17 45"/>
         </svg>
-      </span>
+      </span></span>
     </button>
   </div>
   <a class="scroll" href="#features" aria-label="Возможности"><svg class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9 8 9-8"/></svg></a>
@@ -78,7 +83,7 @@
         <summary><svg class="icon apps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="7" height="7" rx="1.8"/><rect x="2" y="15" width="7" height="7" rx="1.8"/><rect x="15" y="2" width="7" height="7" rx="1.8"/><rect x="15" y="15" width="7" height="7" rx="1.8"/></svg>Приложения и поиск</summary>
         <p>Нажмите <kbd>Win</kbd> и сразу печатайте название. Чтобы собрать папку, задержите один значок над другим и отпустите.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="media/apps-ru.webp" src="media/apps-ru.mp4" aria-label="Поиск Photoshop и объединение Telegram и Discord в папку «Чаты»"></video>
           <button type="button" hidden aria-label="Воспроизвести видео — Приложения и поиск"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -87,7 +92,7 @@
         <summary><svg class="icon calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="17" rx="3"/><path d="M3 10h18M7 2v5M17 2v5"/></svg>Календарь и погода</summary>
         <p>Нажмите на часы и напишите «ужин завтра в 19». Нажмите <kbd>Enter</kbd>, чтобы сохранить план. Для прогноза введите «погода» и город.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="media/calendar-ru.webp" src="media/calendar-ru.mp4" aria-label="Запись плана, выбор дня в календаре, прогноз в Праге и напоминание об ужине"></video>
           <button type="button" hidden aria-label="Воспроизвести видео — Календарь и погода"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -96,7 +101,7 @@
         <summary><svg class="icon music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 18V5l13-3v13"/><circle cx="5" cy="18" r="3"/><circle cx="18" cy="15" r="3"/></svg>Музыка и уведомления</summary>
         <p>Нажмите на обложку, чтобы сменить трек. Кнопка со строками включает текст песни. Сообщения из Telegram и других приложений появляются прямо на островке.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="media/music-ru.webp" src="media/music-ru.mp4" aria-label="Переключение треков, перемотка и сообщение от Алисы"></video>
           <button type="button" hidden aria-label="Воспроизвести видео — Музыка и уведомления"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -105,7 +110,7 @@
         <summary><svg class="icon looks" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="6.5" r="3"/><circle cx="16" cy="17.5" r="3"/><path d="M2 6.5h3m6 0h11M2 17.5h11m6 0h3"/></svg>Внешний вид</summary>
         <p>В настройках откройте «Вид». Выберите стекло или графит, поменяйте фон и скругление углов. Перетащите островок к любому краю экрана.</p>
         <figure class="clip">
-          <video muted controls playsinline preload="none" width="1120" height="700"
+          <video muted controls playsinline loading="lazy" preload="none" width="1120" height="700"
             poster="media/looks-ru.webp" src="media/looks-ru.mp4" aria-label="Выбор живого фона и изменение формы панели в настройках LOFF"></video>
           <button type="button" hidden aria-label="Воспроизвести видео — Внешний вид"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1z"/></svg></button>
         </figure>
@@ -116,6 +121,15 @@
   <section id="start" class="split">
     <div><h2>Первый запуск</h2><p>Windows 10 (1809 и новее) и 11, x64.</p><a class="download" href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip" data-zip><svg class="icon windows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M1 4.1 10.1 2.9v8.4H1zm10.4-1.4L23 1v10.3H11.4zM1 12.6h9.1v8.5L1 19.8zm10.4 0H23V23l-11.6-1.7z"/></svg>Скачать LOFF</a></div>
     <ol><li><h3>Скачайте архив</h3><p>Распакуйте ZIP в постоянную папку, в которую можно сохранять файлы.</p></li><li><h3>Запустите LOFF.exe</h3><p>Установка и права администратора не нужны. Программа не подписана, поэтому Windows может показать предупреждение.</p></li><li><h3>Нажмите Win</h3><p>Откроется панель LOFF. При первом запуске панель задач Windows скроется. Чтобы вернуть её, нажмите <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>Alt</kbd>&nbsp;+&nbsp;<kbd>T</kbd>.</p></li></ol>
+  </section>
+  <section id="plus" class="split" aria-labelledby="plus-title">
+    <img src="media/orbit.webp" loading="lazy" decoding="async" alt="" width="1000" height="680">
+    <div>
+      <h2 id="plus-title">Скоро выйдет LOFF <span>Plus</span></h2>
+      <p>Островок останется полностью бесплатным.</p>
+      <p>Plus можно будет подключить по желанию. Он добавит только новые функции. Всё, что уже есть в LOFF, останется доступным без оплаты и новых ограничений. Бесплатные обновления будут такими же масштабными, как и раньше.</p>
+      <a href="https://www.threads.com/@lernoffka">Следить за разработкой в Threads <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
   </section>
   <section id="faq" class="split">
     <h2>Вопросы</h2>
@@ -130,7 +144,7 @@
   </section>
 </main>
 <footer class="wrap">
-  <a class="brand" href="#top"><img src="media/loff.png" alt="" width="48" height="48">LOFF</a>
+  <a class="brand" href="#top"><img src="media/icon.webp" alt="" width="48" height="48">LOFF</a>
   <nav aria-label="Ссылки">
     <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a><a href="https://github.com/Lernoff/loff-tablet">GitHub</a>
     <a href="https://github.com/Lernoff/loff-tablet/issues">Сообщить об ошибке</a><a href="https://www.threads.com/@lernoffka">Threads</a><a href="en/" hreflang="en" lang="en">English</a>
