@@ -60,6 +60,7 @@ dd { margin-top: 8px; }
 .load strong { display: block; font: 600 clamp(56px, 8vw, 104px)/1 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; letter-spacing: -.035em; margin-bottom: 12px; white-space: nowrap; color: #4a43a8; }
 .ask { padding-bottom: clamp(56px, 8vw, 100px); }
 .ask dl { columns: 2; column-gap: clamp(32px, 6vw, 88px); margin-top: 24px; }
+.ask p + p { margin-top: 10px; }
 .ask div { break-inside: avoid; border-top: 1px solid #141a3c2e; padding-block: 18px 26px; }
 
 footer { font-size: 15px; }
