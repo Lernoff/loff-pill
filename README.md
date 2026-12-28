@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.0/LOFF-1.4-win64.zip">Download LOFF 1.4 for Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip">Download LOFF 1.4.1 for Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.0">What's new</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.1">What's new</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -26,7 +26,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.4.0/LOFF-1.4-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -98,7 +98,7 @@ Once a day LOFF is counted by an [anonymous counter](https://github.com/Lernoff/
 No account, no ads, no tracking.
 
 - **Covers.** The artist and the title of a track go to iTunes and Deezer, for SoundCloud the address of the track's page goes to SoundCloud. On from the start, turned off in System.
-- **Weather.** The town you type goes to OpenStreetMap, the rounded place of the town you pick goes to MET Norway. Nothing is asked until you pick a town. LOFF doesn't read your location.
+- **Weather.** The town you type goes to OpenStreetMap, the rounded place of the town you pick goes to MET Norway. Nothing is asked until you pick a town. LOFF doesn't read your location. Both services are told the name LOFF, its version and the address of this page.
 - **Updates and the count.** GitHub. Both can be turned off.
 - **Google** opens in your browser when you press Search or Translate.
 
