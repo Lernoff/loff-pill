@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.1/LOFF-1.5.1-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.5.1 для Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.5.2 для Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.1">Что нового в 1.5.1</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.2">Что нового в 1.5.2</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -36,7 +36,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.1/LOFF-1.5.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
@@ -153,7 +153,7 @@ LOFF также читает список чатов в окне Telegram Deskto
 <details>
 <summary><strong>Известная проблема: игры</strong></summary>
 
-В некоторых играх LOFF пока сбоит. Проблема известна, её исправляют. Если что-то пошло не так, напишите автору: хватит названия игры и того, что случилось. Почта, Instagram и Threads лежат в «Настройки» → «Связь с автором».
+С версии 1.5.2 после Win поверх игры виден курсор, и островок открывается там быстрее. В некоторых играх LOFF всё ещё может сбоить: работа над ними не закончена. Если что-то пошло не так, напишите автору: хватит названия игры и того, что случилось. Почта, Instagram и Threads лежат в «Настройки» → «Связь с автором».
 
 </details>
 
