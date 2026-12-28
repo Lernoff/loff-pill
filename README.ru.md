@@ -123,4 +123,16 @@ LOFF также читает список чатов в окне Telegram Deskto
 
 ---
 
-LOFF распространяется бесплатно.
+<h3 align="center">Поддержать автора</h3>
+
+<p align="center">
+  LOFF сейчас полностью бесплатен, и лучшая поддержка для меня от вас —<br>
+  подписка в Threads и звезда на GitHub.<br>
+  Это не последняя моя работа, поэтому предлагаю за мной следить.
+</p>
+
+<p align="center">
+  <a href="https://www.threads.com/@lernoffka"><img src="./assets/loff-threads-ru-f842d7b6.png" width="244" height="42" alt="Подписаться в Threads"></a>
+  &nbsp;
+  <a href="https://github.com/Lernoff/loff-tablet"><img src="./assets/loff-star-ru-11c58318.png" width="198" height="42" alt="Звезда на GitHub"></a>
+</p>

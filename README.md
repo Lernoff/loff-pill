@@ -125,4 +125,16 @@ LOFF still misbehaves in some games. The problem is known and being fixed. If so
 
 ---
 
-LOFF is free.
+<h3 align="center">Support the author</h3>
+
+<p align="center">
+  LOFF is completely free right now.<br>
+  The best way to support me is to follow me on Threads and star LOFF on GitHub.<br>
+  This is not my last project, so keep an eye on what comes next.
+</p>
+
+<p align="center">
+  <a href="https://www.threads.com/@lernoffka"><img src="./assets/loff-threads-en-f65dfd40.png" width="201" height="42" alt="Follow on Threads"></a>
+  &nbsp;
+  <a href="https://github.com/Lernoff/loff-tablet"><img src="./assets/loff-star-en-44b5ca2b.png" width="176" height="42" alt="Star on GitHub"></a>
+</p>
