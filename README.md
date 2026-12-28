@@ -46,6 +46,20 @@ It runs on Windows 10 version 1809 and newer and on Windows 11, x64. On the firs
 
 <sub>Bahasa Indonesia, Čeština, Deutsch, English, Español, Français, Italiano, Nederlands, Polski, Português (Brasil), Tiếng Việt, Türkçe, Русский, Українська, 日本語, 한국어, 简体中文, 繁體中文</sub>
 
+## Calendar and weather
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/loff-calendar-e28b51d3.png">
+    <img src="./assets/loff-calendar-e28b51d3.gif" width="876" alt="The time on the pill is clicked, a dinner with Alice is typed and saved for tomorrow at 7 PM. The date opens the month, December 26 is picked and the cinema is added. Weather boston is typed, the town is picked from a list, and the hours ahead and the week appear. Then the pill says snow at 11 AM, counts down to the dinner and shows a reminder with the buttons 10 more min and Done.">
+  </picture>
+</p>
+
+1. **Add a plan.** Click the time and type it the way you would say it: `dinner with Alice tomorrow 7pm`. The words LOFF took for the day and the time turn blue. <kbd>Enter</kbd> saves it.
+2. **Open the month.** Click the date. Pick a day and type the rest. Days with plans have a dot.
+3. **Turn on the weather.** Click the time, type `weather` and your town, press <kbd>Enter</kbd> and pick the town. Click a day to see its hours.
+4. **LOFF does the rest.** An hour before snow or rain the pill says so. 15 minutes before a plan it counts down, and when it is time it asks: 10 more minutes or done.
+
 <details>
 <summary><strong>How to keep the Windows taskbar</strong></summary>
 
