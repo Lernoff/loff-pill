@@ -1,16 +1,26 @@
-<h1 align="center">LOFF</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/loff-cat-dark-9f0a57f8.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/loff-cat-light-755754b4.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/loff-cat-dark-9f0a57f8.gif">
+    <img src="./assets/loff-cat-light-755754b4.gif" width="224" height="176" alt="LOFF">
+  </picture>
+</p>
+
+<h3 align="center">More room for work in Windows 10 and 11</h3>
 
 <p align="center">
-  <strong>More room for work in Windows 10 and 11</strong><br>
   Hide the standard taskbar and free a whole strip of the screen for your windows.<br>
   A compact LOFF pill stays at the edge.<br>
   Press <kbd>Win</kbd> to open it
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip">Download LOFF 1.4.1 for Windows x64</a></strong>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.1">What's new</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.4.1 for Windows x64"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.1">What's new in 1.4.1</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;

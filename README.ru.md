@@ -1,16 +1,26 @@
-<h1 align="center">LOFF</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/loff-cat-dark-9f0a57f8.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/loff-cat-light-755754b4.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/loff-cat-dark-9f0a57f8.gif">
+    <img src="./assets/loff-cat-light-755754b4.gif" width="224" height="176" alt="LOFF">
+  </picture>
+</p>
+
+<h3 align="center">Больше места для работы в Windows 10 и 11</h3>
 
 <p align="center">
-  <strong>Больше места для работы в Windows 10 и 11</strong><br>
   Скройте стандартную панель задач и освободите целую полосу экрана для окон.<br>
   У края экрана останется компактная пилюля LOFF.<br>
   Нажмите <kbd>Win</kbd>, что бы раскрыть таблетку
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip">Скачать LOFF 1.4.1 для Windows x64</a></strong>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.1">Что нового</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.4.1 для Windows x64"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.1">Что нового в 1.4.1</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
   &nbsp; · &nbsp;
