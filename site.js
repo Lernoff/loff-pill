@@ -5,7 +5,10 @@
 function islandPreview(button) {
   const frames = button.querySelector('.frames')
   const reduced = matchMedia('(prefers-reduced-motion: reduce)')
-  const last = 11
+  // Visible bounds inside each sprite cell, taken from the recording.
+  const bounds = [[1120,332], [998,267], [820,173], [718,120], [682,100], [662,90],
+    [651,84], [644,80], [640,78], [638,77], [637,76], [636,76]]
+  const last = bounds.length - 1
   let index = 0
   let target = 0
   let timer
@@ -15,6 +18,8 @@ function islandPreview(button) {
     if (reduced.matches) index = target
     else index += Math.sign(target - index)
     frames.style.objectPosition = '50% ' + (100 * index / last) + '%'
+    button.style.setProperty('--frame-width', 100 * bounds[index][0] / bounds[0][0] + '%')
+    button.style.setProperty('--frame-height', 100 * bounds[index][1] / bounds[0][1] + '%')
     if (index !== target) timer = setTimeout(advance, 40)
   }
 
