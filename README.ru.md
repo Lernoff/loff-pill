@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.0/LOFF-1.4-win64.zip">Скачать LOFF 1.4 для Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip">Скачать LOFF 1.4.1 для Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.0">Что нового</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.4.1">Что нового</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -26,7 +26,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.4.0/LOFF-1.4-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.4.1/LOFF-1.4.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
@@ -96,7 +96,7 @@ LOFF также читает список чатов в окне Telegram Deskto
 Без аккаунта, рекламы и слежки.
 
 - **Обложки.** Исполнитель и название трека уходят в iTunes и Deezer, для SoundCloud — адрес страницы трека в сам SoundCloud. Включено сразу, отключается в разделе «Система».
-- **Погода.** Город, который вы пишете, уходит в OpenStreetMap, округлённое место выбранного города — в MET Norway. Пока город не выбран, запросов нет. Ваше местоположение LOFF не читает.
+- **Погода.** Город, который вы пишете, уходит в OpenStreetMap, округлённое место выбранного города — в MET Norway. Пока город не выбран, запросов нет. Ваше местоположение LOFF не читает. Обе службы узнают название LOFF, версию и адрес этой страницы.
 - **Обновления и отметка в счётчике.** GitHub. Отключается и то и другое.
 - **Google** открывается в вашем браузере, когда вы нажимаете «Найти» или «Перевести».
 
