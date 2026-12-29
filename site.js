@@ -70,7 +70,7 @@ function demo(clip) {
 // when the corresponding Windows archive really exists in the same repository.
 async function updateRelease() {
   if (location.protocol !== 'https:') return
-  const repo = 'Lernoff/loff-tablet'
+  const repo = 'Lernoff/loff-pill'
   try {
     const response = await fetch('https://api.github.com/repos/' + repo + '/releases/latest', {
       priority: 'low', credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(4500)
