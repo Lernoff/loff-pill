@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.5.2 for Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.6 for Windows x64"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
   &nbsp; · &nbsp;
   <a href="./README.ru.md">Русский</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.2">What's new in 1.5.2</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.6.0">What's new in 1.6</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -41,7 +41,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -167,9 +167,8 @@ Since 1.5.2 you see the pointer when you press Win over a game, and the island o
 <h3 align="center">Support the author</h3>
 
 <p align="center">
-  LOFF is completely free right now.<br>
-  The best way to support me is to follow me on Threads and star LOFF on GitHub.<br>
-  This is not my last project, so keep an eye on what comes next.
+  LOFF’s core features stay free. <a href="https://loff-plus.loff-tablet.workers.dev/buy">LOFF Plus</a> adds video backgrounds, custom icons and frosted glass on one PC for $3 a month.<br>
+  You can also support LOFF by following me on Threads or starring the project on GitHub.
 </p>
 
 <p align="center">

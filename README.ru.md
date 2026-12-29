@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.5.2 для Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.6 для Windows x64"></a>
 </p>
 
 <p align="center">
   <a href="https://lernoff.github.io/loff-tablet/">Сайт LOFF и примеры работы</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.2">Что нового в 1.5.2</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.6.0">Что нового в 1.6</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -39,7 +39,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.5.2/LOFF-1.5.2-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
@@ -165,9 +165,8 @@ LOFF также читает список чатов в окне Telegram Deskto
 <h3 align="center">Поддержать автора</h3>
 
 <p align="center">
-  LOFF сейчас полностью бесплатен, и лучшая поддержка для меня от вас —<br>
-  подписка в Threads и звезда на GitHub.<br>
-  Это не последняя моя работа, поэтому предлагаю за мной следить.
+  Базовые функции LOFF остаются бесплатными. <a href="https://loff-plus.loff-tablet.workers.dev/buy">LOFF Plus</a> за 3 $ в месяц открывает живой фон, свои значки и матовое стекло на одном ПК.<br>
+  Также можно поддержать проект подпиской в Threads или звездой на GitHub.
 </p>
 
 <p align="center">
