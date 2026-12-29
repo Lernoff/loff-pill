@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.6 for Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.6.0/LOFF-1.6-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.6 for Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://lernoff.github.io/loff-tablet/en/">LOFF website and demos</a>
+  <a href="https://lernoff.github.io/loff-pill/en/">LOFF website and demos</a>
   &nbsp; · &nbsp;
   <a href="./README.ru.md">Русский</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.6.0">What's new in 1.6</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.6.0">What's new in 1.6</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases">All versions</a>
   &nbsp; · &nbsp;
   <a href="./LICENSE">License</a>
   &nbsp; · &nbsp;
@@ -41,7 +41,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.6.0/LOFF-1.6-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -174,5 +174,5 @@ Since 1.5.2 you see the pointer when you press Win over a game, and the island o
 <p align="center">
   <a href="https://www.threads.com/@lernoffka"><img src="./assets/loff-threads-en-f65dfd40.png" width="201" height="42" alt="Follow on Threads"></a>
   &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet"><img src="./assets/loff-star-en-44b5ca2b.png" width="176" height="42" alt="Star on GitHub"></a>
+  <a href="https://github.com/Lernoff/loff-pill"><img src="./assets/loff-star-en-44b5ca2b.png" width="176" height="42" alt="Star on GitHub"></a>
 </p>

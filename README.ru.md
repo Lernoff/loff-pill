@@ -15,15 +15,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.6 для Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.6.0/LOFF-1.6-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.6 для Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://lernoff.github.io/loff-tablet/">Сайт LOFF и примеры работы</a>
+  <a href="https://lernoff.github.io/loff-pill/">Сайт LOFF и примеры работы</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.6.0">Что нового в 1.6</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.6.0">Что нового в 1.6</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases">Все версии</a>
   &nbsp; · &nbsp;
   <a href="./LICENSE">Лицензия</a>
   &nbsp; · &nbsp;
@@ -39,7 +39,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.6.0/LOFF-1.6-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.6.0/LOFF-1.6-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
@@ -172,5 +172,5 @@ LOFF также читает список чатов в окне Telegram Deskto
 <p align="center">
   <a href="https://www.threads.com/@lernoffka"><img src="./assets/loff-threads-ru-f842d7b6.png" width="244" height="42" alt="Подписаться в Threads"></a>
   &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet"><img src="./assets/loff-star-ru-11c58318.png" width="198" height="42" alt="Звезда на GitHub"></a>
+  <a href="https://github.com/Lernoff/loff-pill"><img src="./assets/loff-star-ru-11c58318.png" width="198" height="42" alt="Звезда на GitHub"></a>
 </p>
