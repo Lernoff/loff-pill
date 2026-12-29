@@ -7,12 +7,11 @@
   </picture>
 </p>
 
-<h3 align="center">Больше места для работы в Windows 10 и 11</h3>
+<h1 align="center">LOFF для Windows 10 и 11</h1>
 
 <p align="center">
-  Скройте стандартную панель задач и освободите целую полосу экрана для окон.<br>
-  У края экрана останется компактная пилюля LOFF.<br>
-  Нажмите <kbd>Win</kbd>, что бы раскрыть таблетку
+  LOFF собирает приложения, музыку и уведомления в компактном островке у края экрана.<br>
+  Нажмите <kbd>Win</kbd>, чтобы раскрыть его. Привычную панель задач Windows можно оставить рядом с островком.
 </p>
 
 <p align="center">
@@ -20,6 +19,8 @@
 </p>
 
 <p align="center">
+  <a href="https://lernoff.github.io/loff-tablet/">Сайт LOFF и примеры работы</a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.2">Что нового в 1.5.2</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>

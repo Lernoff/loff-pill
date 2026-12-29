@@ -7,12 +7,11 @@
   </picture>
 </p>
 
-<h3 align="center">More room for work in Windows 10 and 11</h3>
+<h1 align="center">LOFF for Windows 10 and 11</h1>
 
 <p align="center">
-  Hide the standard taskbar and free a whole strip of the screen for your windows.<br>
-  A compact LOFF pill stays at the edge.<br>
-  Press <kbd>Win</kbd> to open it
+  LOFF puts your apps, music and notifications in a compact island at the edge of your screen.<br>
+  Press <kbd>Win</kbd> to open it. You can also keep the Windows taskbar and use the island alongside it.
 </p>
 
 <p align="center">
@@ -20,6 +19,10 @@
 </p>
 
 <p align="center">
+  <a href="https://lernoff.github.io/loff-tablet/en/">LOFF website and demos</a>
+  &nbsp; · &nbsp;
+  <a href="./README.ru.md">Русский</a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.5.2">What's new in 1.5.2</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">All versions</a>
