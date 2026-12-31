@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.6.0/LOFF-1.6-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.6 для Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.6.1/LOFF-1.6.1-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.6.1 для Windows x64"></a>
 </p>
 
 <p align="center">
   <a href="https://lernoff.github.io/loff-pill/">Сайт LOFF и примеры работы</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.6.0">Что нового в 1.6</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.6.1">Что нового в 1.6.1</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-pill/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -39,7 +39,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.6.0/LOFF-1.6-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.6.1/LOFF-1.6.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
