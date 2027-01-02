@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.7.0/LOFF-1.7-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.7 for Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.7.1/LOFF-1.7.1-win64.zip"><img src="./assets/loff-download-en-75f731d8.png" width="250" height="46" alt="Download LOFF 1.7.1 for Windows x64"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
   &nbsp; · &nbsp;
   <a href="./README.ru.md">Русский</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.7.0">What's new in 1.7</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.7.1">What's new in 1.7.1</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-pill/releases">All versions</a>
   &nbsp; · &nbsp;
@@ -41,7 +41,7 @@
 
 ## First start
 
-1. [Download the ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.7.0/LOFF-1.7-win64.zip) and unpack it to a permanent folder you can write to.
+1. [Download the ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.7.1/LOFF-1.7.1-win64.zip) and unpack it to a permanent folder you can write to.
 2. Run **LOFF.exe**. The program is not signed, so Windows may show a warning.
 3. Press <kbd>Win</kbd> and choose an app. The island shows the main things by itself, then offers to install and to open its settings. Both are up to you, and administrator rights are not needed.
 
@@ -50,6 +50,10 @@ It runs on Windows 10 version 1809 and newer and on Windows 11, x64. On the firs
 <a name="languages"></a>LOFF speaks 18 languages and starts in the one of Windows. To switch, open System → Language.
 
 <sub>Bahasa Indonesia, Čeština, Deutsch, English, Español, Français, Italiano, Nederlands, Polski, Português (Brasil), Tiếng Việt, Türkçe, Русский, Українська, 日本語, 한국어, 简体中文, 繁體中文</sub>
+
+## New in 1.7.1
+
+Select a folder in LOFF Files to see its size in the details pane, including files in subfolders. Select several files and folders to see their combined size. The sidebar shows free space and total capacity for each drive.
 
 ## New in 1.7
 
