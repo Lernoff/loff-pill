@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.6.1/LOFF-1.6.1-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.6.1 для Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.7.0/LOFF-1.7-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.7 для Windows x64"></a>
 </p>
 
 <p align="center">
   <a href="https://lernoff.github.io/loff-pill/">Сайт LOFF и примеры работы</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.6.1">Что нового в 1.6.1</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.7.0">Что нового в 1.7</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-pill/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -39,7 +39,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.6.1/LOFF-1.6.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.7.0/LOFF-1.7-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
@@ -48,6 +48,12 @@
 LOFF говорит на 18 языках и запускается на языке Windows. Сменить язык: «Система» → «Язык».
 
 <sub>Bahasa Indonesia, Čeština, Deutsch, English, Español, Français, Italiano, Nederlands, Polski, Português (Brasil), Tiếng Việt, Türkçe, Русский, Українська, 日本語, 한국어, 简体中文, 繁體中文</sub>
+
+## Новое в 1.7
+
+Нажмите на часы, чтобы записать заметку, составить список с галочками или распланировать день. Напишите «Обложка на 2 часа», и LOFF найдёт свободное время. В настройках теперь можно найти нужный переключатель по названию. Ещё мы уменьшили нагрузку при открытии «Пуска» и быстрых настроек.
+
+**По умолчанию папки открывает Проводник Windows.** Чтобы открывать папки из островка в LOFF Files (бета), выберите **«Настройки» → «Вид» → «Проводник» → «Вид окон» → «Островок»** или **«Свой»**. Для возврата выберите **Windows**. Win+E по-прежнему открывает Проводник Windows.
 
 ## Календарь и погода
 
