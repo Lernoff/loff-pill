@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.7.1/LOFF-1.7.1-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.7.1 для Windows x64"></a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/download/v1.7.2/LOFF-1.7.2-win64.zip"><img src="./assets/loff-download-ru-58ed95b0.png" width="246" height="46" alt="Скачать LOFF 1.7.2 для Windows x64"></a>
 </p>
 
 <p align="center">
   <a href="https://lernoff.github.io/loff-pill/">Сайт LOFF и примеры работы</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.7.1">Что нового в 1.7.1</a>
+  <a href="https://github.com/Lernoff/loff-pill/releases/tag/v1.7.2">Что нового в 1.7.2</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-pill/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -39,7 +39,7 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.7.1/LOFF-1.7.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-pill/releases/download/v1.7.2/LOFF-1.7.2-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
@@ -48,6 +48,10 @@
 LOFF говорит на 18 языках и запускается на языке Windows. Сменить язык: «Система» → «Язык».
 
 <sub>Bahasa Indonesia, Čeština, Deutsch, English, Español, Français, Italiano, Nederlands, Polski, Português (Brasil), Tiếng Việt, Türkçe, Русский, Українська, 日本語, 한국어, 简体中文, 繁體中文</sub>
+
+## Новое в 1.7.2
+
+Откройте папку в Проводнике LOFF и нажмите «Очистка» или Ctrl+Shift+D. В обзоре видно, какие папки и файлы занимают больше всего места. В разделе «Дубликаты» выберите, какую копию оставить. Проверьте список в разделе «Выбрано» и подтвердите перенос в корзину. Место на диске освободится после очистки корзины Windows.
 
 ## Новое в 1.7.1
 
